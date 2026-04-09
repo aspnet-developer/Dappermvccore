@@ -1,0 +1,11 @@
+﻿@model Employee
+
+<h2>Edit Employee</h2>
+
+<form asp-action="Edit">
+    <input type="hidden" asp-for="Id" />
+    <input asp-for="Name" /><br />
+    <input asp-for="Email" /><br />
+    <input asp-for="Salary" /><br />
+    <button type="submit">Update</button>
+</form>

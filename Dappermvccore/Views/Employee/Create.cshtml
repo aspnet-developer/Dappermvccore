@@ -1,0 +1,10 @@
+﻿@model Employee
+
+<h2>Create Employee</h2>
+
+<form asp-action="Create">
+    <input asp-for="Name" placeholder="Name" /><br />
+    <input asp-for="Email" placeholder="Email" /><br />
+    <input asp-for="Salary" placeholder="Salary" /><br />
+    <button type="submit">Save</button>
+</form>
